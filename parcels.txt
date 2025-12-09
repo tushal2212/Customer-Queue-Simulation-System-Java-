@@ -1,0 +1,11 @@
+X919, 2.5, London
+X064, 1.2, Manchester
+X682, 3.8, Glasgow
+X780, 4.5, Birmingham
+X782, 2.0, Leeds
+X316, 3.3, Bristol
+X278, 5.0, Liverpool
+X720, 4.8, Edinburgh
+X475, 2.7, Cardiff
+X386, 1.9, Belfast
+
